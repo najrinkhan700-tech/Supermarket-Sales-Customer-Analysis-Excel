@@ -49,7 +49,7 @@ This project focuses on analyzing supermarket sales and customer purchasing patt
 
 The following dashboard provides an interactive overview of supermarket sales performance and customer insights.
 
-![Supermarket Sales Dashboard](Dashboard Image.png)
+![Supermarket Sales Dashboard](Dashboard_Image.png)
 
 ## Conclusion
 This project demonstrates practical Excel skills in data cleaning, exploratory data analysis, business reporting, and interactive dashboard development.
